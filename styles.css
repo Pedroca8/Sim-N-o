@@ -1,0 +1,105 @@
+/* reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased; 
+    font-family: 'inter', sans-serif;
+}
+img{
+    max-width: 100%;
+    display: block;
+}
+a{
+    display: inline-block;
+    text-decoration: none;
+}
+button{
+    background-color: transparent;
+    cursor: pointer;
+    border: none;
+}
+html{
+  
+    color: black;
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+/* grid */
+.container{
+    width: 100%;
+    max-width: 124.6rem;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+/* home */
+.elemento {
+    max-width: 100%;
+    height: 100vh;
+    background: linear-gradient(
+    45deg,
+    #ddded6,
+    #8f8f8fa1,
+    #f3cd8ba1
+  );
+  background-size: 4000% 4000%;
+  animation: hueRotate 10s ease infinite;
+}
+
+@keyframes hueRotate {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.s-hero .imgfoto{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 4.6rem;
+}
+.s-hero .foto{
+    object-position: 0 -130px;
+    object-fit: cover;
+    width: 699px;
+    height: 377px;
+    border-radius: 20px;
+    border: 2px solid black;
+}
+.s-hero .texto{
+    display: flex;
+    margin: 0 auto;
+    padding: 20px 0;
+   justify-content: center;
+   align-items: center; 
+    font-size: 16px;
+    max-width: 700px;
+    height: 100%;
+}
+.s-hero .s-button{
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.s-hero .s-button .img-star{
+    animation: girar 10s linear infinite;
+} 
+@keyframes girar {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.s-hero .s-button a{
+    font-size: 32px;
+    color: black;
+    border-radius: 20px;
+    border: 2px solid black;   
+    padding: 15px 30px; 
+     transition: background-color 0.3s ease;
+
+}  
+.s-hero .s-button a:hover{
+      background-color: #000000;
+      color: white;
+}
